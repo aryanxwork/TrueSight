@@ -1,0 +1,10390 @@
+{
+ "audio:df24\\audio-data\\audio-data\\z0N6hk8lltTW6lIXwBIevrluKys.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0465,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0465
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ZNINTMKs7wxtpaP0iiJLEdiS8QU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1248,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1248
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\8kANg-Jh-7Zu_wNAq3hPIc2-xpY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0235,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0235
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\-Jsgim-30QZECKyBUSQ833b5t88.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0219,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0219
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5_sVFeQ4JyHtu2bIysyApXAtDyI.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0245,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0245
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\jyAn-UV714Ne6kSvi7GuvBXnkBo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9833,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9833
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\10okkdxRBbxf4hj_FczVj96B8rM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5976,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5976
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\qP6cVwywVHGJbJSHryOD5UG5xYs.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.2386,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2386
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\s3YtUkweCGb8HADQ1sbmb8S6Syk.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0159,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0159
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\4TsxRF-JgxiF9v9muWLVTkYzxac.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1744,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1744
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\6Mq21iGILG86MqIZxkBAOYVsnuo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.4148,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4148
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\yIMBXw6B83c2sNzLYE1mNrOufq0.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0616,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0616
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RymXOBdVUAQFq6tExbScHPxBfiw.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0832,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0832
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\JHm_wEDpEYVTyyFi9TaqIjEpOEs.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.8313,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.8313
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\-yPwv-3gdEgmKql_wNyj9aa3KdY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\0zYuw2zdBJjjh7qdWR9EmmG5mpo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.058,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.058
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\yeCz7c0vYHtzUHzKaBUU8UBrcVE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9536,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9536
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RRaUNrrBV8HiJhUVvEtXDsSsBL4.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0225,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0225
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\p2FS98YGHjuymMe12mNiYI-HKjU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0511,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0511
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\mpCjECJDCWdPPd_D7huQwyhGEEc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0856,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0856
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\cfNudUzQGgou_2p7vRgWm_gNdGg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0955,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0955
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\mO7sfKOei7WxiclOkR2O8seyqiQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0161,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0161
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\b7R4YTMBvi2jBsuNVL1F_ghIigg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0589,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0589
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\C2itTABNRmzZt3NMWX5xtgV2E-g.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.161,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.161
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\zKp_JooJlF9GjQS33PmDQ1zq0E8.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.2674,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2674
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\FFyyMVZFCTVf4ZvtLKLnByDF4Ps.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.019,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.019
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\tpuyL4oMECmXxFpT-OJbL1Lja8w.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.6719,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.6719
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\8KkAKX74XP2oJQkieIYsyNb7FQM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.8713,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.8713
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\-wHhS6r-xuXnfOId95KMz5YTuJ4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0239,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0239
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\eTJ8UsZ-v0fRs5W7PlBtIHdFCSg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0387,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0387
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\d31WLIBiZQ6FVAwbi3AoOm-Bj-U.m4a": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9051,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9051
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\K1ClvEswgnAQKYn9b5douYGAu2I.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0288,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0288
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2lEoRQwKqs3KMr0V2cAGhFGTzi0.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0219,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0219
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\qC_-_mIxNk9nQSlwmYvubadv8Mg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0258,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0258
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\hhpFOpZ8uIFPgLF_sZ19RO2rHa4.m4a": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1397,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1397
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\bE8lQwuwYYpXISwzG5SsddMPkQ4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3067,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.3067
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3XLgnlgIIkYpJNmQHdomc2Az3yw.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0196,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0196
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\lC1UbpzbmoOvWZGCqxro3dpoltk.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0224,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0224
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\qhtjYEPYaUmKVRrFBj_eADhY2PY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.022,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.022
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5JCwUp9EWt-_hLy45iLPzo9lRVQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0772,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0772
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\fFSnYtPiPer5m3TfzFK8ykk9xtM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0245,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0245
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\jncTr-OKCoFd0k1KjOF0iuaBJ4M.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0239,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0239
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\1XrGfPTRRH3DzTScEP6tE3UG7AE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5237,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5237
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\LvF8m9bqoE6X489daXE6qZgadhQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.048,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.048
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\iacsD48a4oRLQhvySb1V5JwKSBg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1042,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1042
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2aJAimOHNIK-pCIXVTQm4DkvxIc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.796,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.796
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\orC9GOQyjdxx2ItaZTwj2x-jv08.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.037,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.037
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\P-K74VlITIbQqnqo4zqjHTwIT40.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1103,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1103
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\cVP9TRgZifY966_tjAZRAqdSDgs.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1134,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1134
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ydlRx7uhYKaYPpSZPgDwJKXRVwY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0266,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0266
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\LOVAgpsiXm9r2qUfFei9eC8T2fo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1379,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1379
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\vX5m94qpOya7MkotJC4XSuUEshE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0174,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0174
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\pGXfD0jifBh-ro8O0mYGbtQWJmI.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5474,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5474
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\GNeMmm3W7_gYcvm5-4NfFjl6dw4.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0199,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0199
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\_dhqyi7suQHud3iTVbQfa_Y7ilM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.2007,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2007
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\gkLwWybdO5qRMkyLYvjz9VXVYH8.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5125,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5125
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\q0uY5osP6jlobwbKVER772ecM4I.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9631,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9631
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\0ke6YqRez7i8RIq8Ye6i37OmZ3U.m4a": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0652,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0652
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\efHkPosJFZ0v83GJh7QgYvvfAVo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0833,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0833
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3XugQRGrQ0gh2uMym52aohXZ0-I.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3844,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.3844
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\-HVv3mQqeR3vTCEay0GlYBBL7Og.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0509,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0509
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\QlRhSxTXGXPoEX1aVWY6C2IeY4M.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0368,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0368
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\BUltyRJulK2TsgMISLWS4uh50Ss.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0172,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0172
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\c8sBjTCANhn0Lv_9_mWgqnVgYYI.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\pQHK2qZ4rPi8u5G_6MpYDlTduM8.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ULnv4j2LvMB-OODgMGlnJfVca7E.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\DiFc2gOFISiuOqmcvpBYLxBWc-o.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.4218,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4218
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2AqxqVcKS1UoUZNInWqyL27Yir0.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0256,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0256
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3w_ehaR1tt8uBOz1RUbJArNJb4A.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.18,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.18
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\k2vXXwUrO3hzWjcslRbbGxeyzEU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.6575,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.6575
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\donVqpIWOeu4MH7I29OrrN69ntQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0413,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0413
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\DTZFvMWUNwWX2QRi5urlKYYKxs0.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0218,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0218
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3mRAH7wzQuK3-mHj3C-tUnLPncA.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0584,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0584
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ie9M450YlUoog4zEf2K0gaLq7CE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0206,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0206
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\HcUrGRPBKgYwKDBhyYt2lh9OxEk.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0231,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0231
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\qRM-iVURM7d6kWIwki8LGr7lmBU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.915,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.915
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\0s5LZ-48YTdNKniDudX_4FoQJ4Y.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0222,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0222
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\x2ZOHnMMXD9FZ3JHJCoMPWKVUkI.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0161,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0161
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\8DdFBErX5zRNJPtwlwDuHzNV6FE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.019,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.019
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\rT0oEkAyPS5j1iUdSBYV3ZLXtOM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5315,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5315
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\BSIpZF4Ct3rp5v3BXVQG9aCw228.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.8714,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.8714
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\P2CukEUNPPodx8tiAIlby3lS6P4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0444,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0444
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\rU7axhjfNAXnu-ZySgRYG8dpywc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.7672,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.7672
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\1BMGMan-McXJopZvTdyyzn_Qh4w.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0205,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0205
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\XzeisJf5ZYntkq-sloBbWCxe4Dc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.7411,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.7411
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\MlghABkRtebtN3Sv-m0pIaXqeGQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.2768,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2768
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\nQd1TPdU3h0keZe4MD8KLXuan_c.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0187,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0187
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EDUCJGmthgZyoij6yHKMJT3P6pc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0192,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0192
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\M0McpDZgmDSm3E5IBYQG1CBDK8M.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0243,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0243
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\CNqgNv-7LyZo3dpFIPL6OlSRcNU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0558,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0558
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\OqCKeeVnVWykpiJxurPfb4YehGM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0207,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0207
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\maeAog9Zqn_svGwDxqP7jh1968s.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\wWBVUgaZeN2aO9q-0pZyTSgqyeY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5115,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5115
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\1ECOwtD1MMZ8GWBIU2AfNaAU34c.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ivSQkDuA5CJINHrHdbl5d9aXSaY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0421,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0421
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\UnbhGkNdvPbm4a4BD9_mVzQ01x4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0754,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0754
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RXNZj-3EF2aJwjA6DOHcW1kZ-6U.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.657,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.657
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\dmtvise-J-wzgO63OuHzL5gUPN4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0631,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0631
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RGYi3hKOA-2Nms576oYa32bJ0K8.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0433,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0433
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\zE20smzK57tAjzYVyygUsh7ilKc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0378,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0378
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\bWza2u9FU8npX6Rh2kGO50qKX3Q.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0206,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0206
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\cK-90mSc-Mqdp7A810AwPf4QSjo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.696,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.696
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\tGz_InUFVTpKgkSmA3Qhx5cwxmE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0287,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0287
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\c7skYk7FhLkc3TxYnlA4ViQAmAg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3434,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.3434
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Dnw26qz_cTwjBjX-hO01jHLrCso.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0226,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0226
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\zabUHLhYPU0YbXHCfpj7OLsxLPU.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\f_WoRkomQl92C7cL6bp7Cgokncw.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.7416,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.7416
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ZIFVYN4ZjDZ-u25BtIblk0P5puE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1987,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\OZ2Fb_iXewuW2KvM2lQh2rJkfmQ.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\MF5lw6I7YJdwARi3EE2ZqllMlXc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0605,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0605
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\9V_B4e-bNIukb4YUZXmQ9vXoagw.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1859,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1859
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\FfHDSZLY_xmeru7Y_JuSyxx1pgs.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.5503,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.5503
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\nNW9UCQdtxbg9cEYPEmkUzDz0A4.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.032,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.032
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ZBzJXZ0edobT62uCrPZXeJyHb1c.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.097,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.097
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\9EAkpmYhUN2iHc1ve7QfHkfO6P8.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.075,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.075
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\oTxKG34DsQcRR1AYFI7LFCVunZQ.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0247,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0247
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\6oxfZ9Yb3NfNs1_EcGZJKLop0HM.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\d1WqoM1WXo7AAQZxxhH4c2lp4QE.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1655,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1655
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\U-BQb6Tg0t-tlHJ4bxpd2fYZyhc.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0351,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0351
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\KbELXR_qpnG0-KuqzA_Tkm-XYKg.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0262,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0262
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\FlHJsLr5DjCHX-PLYaU1RaeWcYo.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0203,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0203
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RPAF9sUd9YDV7v9D5n5kUaMhNnU.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9254,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9254
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\8-swJLTY4GSDNjK-QyDw2_z5Yro.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0234,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0234
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\CsCRFoTYS_L-6N8w85i9PMpTOGw.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.2902,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2902
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\LU3iHS4uqemaSh-C3Bq4VT969iY.mp3": {
+  "kind": "audio",
+  "label": 0,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0159,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0159
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EOh_S04P_MRnAAgWw0roUUUFYVQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9977,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9977
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\X3qnhN8UPXVp8OXP9wo5Cuvlkns.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.996,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.996
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\hhq3BkomkHvWLHjdhVLwAuNq0YQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5NHqdy427-wNfwACt4RyW5P44rk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3565,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.3565
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5v6DnbBeJP8KbH0KZHrkMyWXO0g.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\dYZBUujT4WOZyyPEAk08yu5uDeI.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9979,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9979
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\KSMlDfzDwsFyWF7EOsLTMZFPDac.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9974,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9974
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3Vncl-FFS5bJmWlv3qiCWYYLH7g.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.048,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.048
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\SpRZTr2c3h3jsqX0EgHPP_ZlHdI.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9982,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9982
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2ePEsf1H_qsr6zNjfJtIz46d8Ts.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\LGbnvdy8Hu50NQI6OFOO2l2jhwU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\pSAyN9ZjB2IL_DyWjLR-o0hyDg8.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\6YCaSAYZAFxx8u4hApLjLhna7Gk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9936,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9936
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\W-sRoMLxhe3qb6zPnVht3pOOhnE.m4a": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\UOdM0zqEb4eWBdsyyXZgGriGVyw.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\kqRyAtOmnmpMtP5_z8oz17rMWZE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\4qf8DOjkAp-1FqpaR78Dp24tnok.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\QJYxE0LGb8siWEd1MUNXNWXt17A.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9971,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9971
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5PnOuL2BipwCqyR9QQV0ZiP7USg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9649,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9649
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\g9qCNMHWiu2AfPlmfd3hmJOumRk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.289,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.289
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\JgzcnbjpdEWPdNPBII2PZZvfSEE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9994,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9994
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\7UyCT9YkgKonKfHWrskWi5K_xwo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\dgIAWoLkVYjF1MOUhOe37Stt5iA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Ibgt9pn31zweJyV8v3f0A1z3_Tc.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\xk3Ii0A7irydqPS8LToylRIvpXE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9292,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9292
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ouPx2fwuDkq_8q37oCO_EiO4EkY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Nv7qPxddewLkgcHt5vDqwQl8aN8.dat": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.6163,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.6163
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\_JSOlGcOITaGnTSjjicz9HF5WvE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9982,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9982
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\K9isaESH3vfLAq_Na5IPp0oz8mg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9866,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9866
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\qLKW-fortYsuCsIQ16ItfzOrVLM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\fhGnatg4P0QmjVKcOcRGBsgKXKQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\G1S_50cQr53jeTzBJexKxT_-lzk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1052,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1052
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\K7xk-DWvzKYlq-2m67ismximLNc.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\U8ru4jD6_kNhPRi7hEP8xo9gI7c.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\4VDyAp-x5XZWk1xg4FL_6SrewKQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Zzft69Q5MPwlbObTwxG913HaXHI.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EKUkdWZLt7q1jdIOjWE5bEHeQZo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ofaDP6_fSAgheuV9j4qu-Bn2-tY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9495,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9495
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\mEebysZI_Huv8wAw7zHqw5uNoZY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1037,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1037
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\XzOuZDw7DEuvW1vZvd1DslXXqg4.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.4408,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4408
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\CHbWyC76WtP4ivNtVIOJIwwP7qs.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9913,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9913
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\AhlXgoQWjar2m3gYk-PCl54IJSg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1366,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1366
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\yuF9UBWZZpaqcFQN1swK_rT6sSo.m4a": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9935,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9935
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EgaS9uReu0eKWfjpRsoFyYfkRkw.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\D1TI2XPE-y3985DRodqA-M4FV0o.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9982,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9982
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5KEBP5m1_Q4B8y2rwu3jKsWRE6M.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.6029,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.6029
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\XXgtgVF1P3ui-Q-71UxcIUBO4w0.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0384,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0384
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\F2Jiu8fFZEKxtXJDMsSeuiuuM_M.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\-3yrABevXoXoMUCu3VsqL4r6FRk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\4ZMBOJKFbZFJKLgrvgq0AC8CJOY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9977,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9977
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\y7o_Wi18u7facMNC2US56HPjTFs.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9924,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9924
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\DhM1wVqN1gn8yID9iCaurj7sP00.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\KvGwMvhknNk_6_XRtoLxUMKLMhk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.4539,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4539
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2nyd7vAmeMmenQ1zJ-vLPeLgSLg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1619,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1619
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\KZvYtzFjZ16_kLTjAlbfMCu6akM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.971,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.971
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\IhahnTnKi_8I30fonYD2KRC0oeY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.995,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.995
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\_hnHPzEkbRaL_9K0g3Pkq1uQDdQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EZoFMgB5AblUQ8iKUlg_kWDe1D8.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\7ytLv1uRWtxXTaZW1Z-tc1x1MOU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\n_Aozy9M79AEbF6LkmNTI5Sbg0E.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\eUzOFmPnQ-8QL5kgZpc_F4XDM_c.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\YQGQPuZfNANrj3yoBbGtP-mu9BE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\IDvrZTtkBDmm1WfGt0ldpgr7Fs4.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1523,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.1523
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\lW9LOcRLByC956HqerbzXNdojMs.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\gdHe1eP-wFDKEiZedcOKZTyOq1s.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9482,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9482
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\kkLDCRfUhBTJja6Fwuux3d148BA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9982,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9982
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\roOEyBMNDdjO7hhc0FdVtoP2q0g.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9947,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9947
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RawoJJvllZYi505WftWvN1fnd8E.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\VJ6QcgLLNX6fllFlhR6UVKGbj00.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9392,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9392
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\wWahe0A7Oat-xFTdrBE_3TTHWQE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EAzii8gJZhelmMNkt-W5SJfXSkQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.4451,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4451
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\KNUmILt-iTqn3JyD699jvkNlePQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9977,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9977
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\EUOTxNRAB_oi_Pkm688wBoN_PCA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Z9rBREBwJ17CZ2DHTjqBnC_BHAs.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\SqbG4eQ9dFdLXS4FlXC3-z27RNc.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\fkuL4dWYKGmWF6lkaKsU4NiJtOA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\5RDSVIi9h8pG38vN5ephhVdWdBs.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.998,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.998
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\f9uZCX43A6sUUnwTYk14Cc1R77M.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9726,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9726
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RVjcvziLOMuDnfi5b3EZoNa9Svw.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9252,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9252
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\3GpJ-5T0zGEhlM69NE-YDOhuddU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\bcQ0nUsD6BIMOCwCPULpkDzjInU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0274,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0274
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\AZ9U3-xDF1gHaS_LHJaikaUPmhM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3095,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.3095
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\mJRN7e-ZO7KiaUNRj_AQs3sytEM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.518,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.518
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\w39mW5sguBNuP7kgOCPJBTxFRkk.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\J_ljrqM3jjLvszPDXLsAwh9CKTw.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\gGo6ORdnHqjsa9bDh812vLXBOYo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.557,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.557
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\SNlnaewrBw2du8lOnDtCNUQPbJo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\BlmRouhyCo61wCyiRUeYCTMe4gM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9977,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9977
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\RDxdNwzdJqL5lQ1wbVMX82BNfbc.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\4OimJ5U0L1N36cSqTbpMAPy0lIY.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9972,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9972
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\ZxN7pptM2MCugdN6Aao7WSnWlXM.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Hqx8aym--_P3sXAlx-2cSknL6Ng.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9898,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9898
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\gRQq47n7lKIbH8XCSZNfh06r1j4.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\84_2l1dppAX_qjuGX-br2DqFf68.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\DjG9y4PI4964EMKPcfkOgb-Yo7A.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\_EKnW1ooE4_ilo1w4vAvCZxXmJE.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0163,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0163
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\TNYzSGL7py3hTdlhVQZvY4FwXmQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Ij-BzEIDz9dgL-rAz_2bCvulbO0.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\1E02Bgm1TXvRNgo2xV-4jcAA1WU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\vetYIsG1VG19G4LUVVwmHYZ34BQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\yHLPQMlCJoL7vkS4CPffxdXvoMo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.3933,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.3933
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\9EuKl7YZK4h922HmxEGA0z1BibU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.0887,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0887
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\cgPbfx61LUCqoLXRWhCI_Wgtxd0.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9983,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9983
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\OzCxcbHEZof9z78nfWhvPnD43WU.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9865,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9865
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\6Dxn42SHaKquWNM9I81AnTjuDSg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\n0uhVY2Dhf8GSW1BNad5XBveBUQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\tWt8ubQDPtFZI8eqiwJnG1yYZPw.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\poILt5ODGH16WQvBzoK6p7iP53o.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\2Q6fU2lbobz91hqaH507Lj8TPcA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\O1dSizSUBsxj3L-r2OR2sO-vq4E.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\elTVNnwpcupjFv94XCY2bqOKVS8.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\jkpQQ972_bmexJTt3bKW3GwO5Bo.m4a": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.7787,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.7787
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\z-QLoz_RmrkkjKVEmcazPeBYE_Q.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9559,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9559
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\Z8lqHjPcZN35JShonrM88vbqwB4.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\cmX1ZkDOyhdZM1jF_QXuXu_PgrU.m4a": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\7AUKvpYYxEU1UUwJH6wDIHMH-_Q.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\gecEOcO6Vc2geBpsct65PyuM3zI.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\VHnRPM2DLv-FmAjex1t-PB3Cc8w.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.1807,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1807
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\bbyWSePZkffL4aHZ_ME5IktWnPA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\zJvFR4YrUefyM2MlEKGlPVNyc50.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9923,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9923
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\CRuorgKKPVRwYU4QheLsl_15-JA.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\TnbTVJ2ypOzueSVvTl1JpZtEkXQ.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\HZav9vgS1REFBSNh4cUNBTEfiqc.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\XmnX3kNBcxlGms7LndtJwKouDgo.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.7961,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.7961
+  }
+ },
+ "audio:df24\\audio-data\\audio-data\\U7b5HlVrtjOuVWFUe6FRtsJhqkg.mp3": {
+  "kind": "audio",
+  "label": 1,
+  "source": "df24",
+  "sets": [
+   "df24"
+  ],
+  "score": 0.9762,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9762
+  }
+ },
+ "audio:asv19\\LA_E_5510797.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_1731797.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_6678373.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_4732931.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_1996050.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7137474.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:asv19\\LA_E_1911477.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_2686099.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0532,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0532
+  }
+ },
+ "audio:asv19\\LA_E_4806987.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_1834258.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_1769041.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9983,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9983
+  }
+ },
+ "audio:asv19\\LA_E_5262789.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_6575373.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0328,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.0328
+  }
+ },
+ "audio:asv19\\LA_E_6564642.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9981,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9981
+  }
+ },
+ "audio:asv19\\LA_E_7715335.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_1025210.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_2981668.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_6519082.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_2492808.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_9166764.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_3374326.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_4553567.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7605991.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9937,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9937
+  }
+ },
+ "audio:asv19\\LA_E_7596013.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_5267982.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_4847907.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_6500328.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_2303032.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_1252120.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_8179051.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:asv19\\LA_E_2345020.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_1528017.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_6351867.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:asv19\\LA_E_5759385.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9954,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9954
+  }
+ },
+ "audio:asv19\\LA_E_3097848.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_6673166.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3834937.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_9366516.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_1401779.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_4675044.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_5677700.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9983,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9983
+  }
+ },
+ "audio:asv19\\LA_E_8906806.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_5172390.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9966,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9966
+  }
+ },
+ "audio:asv19\\LA_E_9428167.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_7219119.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_2652576.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_7271625.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_7289734.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_5478215.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_2111022.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_9276352.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9882,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9882
+  }
+ },
+ "audio:asv19\\LA_E_2897344.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:asv19\\LA_E_1940368.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_8697804.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_4330523.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7548673.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_4346216.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_8468825.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.6928,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.6928
+  }
+ },
+ "audio:asv19\\LA_E_1978790.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3879103.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_3366489.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_4122012.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_8133176.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_3781933.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_9489707.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_7655544.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_7416235.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7614883.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_7670098.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0968,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.0968
+  }
+ },
+ "audio:asv19\\LA_E_1210308.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_7841384.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.4902,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.4902
+  }
+ },
+ "audio:asv19\\LA_E_1036359.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_6067185.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_1625656.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_9300592.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_6396126.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9979,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9979
+  }
+ },
+ "audio:asv19\\LA_E_3571409.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_3990069.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_4731730.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7863768.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_5410341.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_9748984.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_9410564.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_4636621.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_5187735.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.936,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.936
+  }
+ },
+ "audio:asv19\\LA_E_8496705.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_2352593.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_5208235.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_6133317.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_7474146.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9939,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9939
+  }
+ },
+ "audio:asv19\\LA_E_4665807.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:asv19\\LA_E_5423982.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_8513681.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:asv19\\LA_E_2217311.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.3505,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "audio": 0.3505
+  }
+ },
+ "audio:asv19\\LA_E_9385301.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3492021.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.996,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.996
+  }
+ },
+ "audio:asv19\\LA_E_6408085.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_2203653.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_7655061.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_6839162.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_2155225.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.998,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.998
+  }
+ },
+ "audio:asv19\\LA_E_4894348.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_1991959.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_6862584.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_2619588.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.8012,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.8012
+  }
+ },
+ "audio:asv19\\LA_E_2343491.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_7878868.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0277,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.0277
+  }
+ },
+ "audio:asv19\\LA_E_6375826.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9975,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9975
+  }
+ },
+ "audio:asv19\\LA_E_8933736.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_3923677.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.2357,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.2357
+  }
+ },
+ "audio:asv19\\LA_E_5070447.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_6281885.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:asv19\\LA_E_3495496.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_9767268.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_2558600.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_2101863.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9032,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.9032
+  }
+ },
+ "audio:asv19\\LA_E_4078714.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7828699.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_8952332.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_4673111.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_5891190.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_1727878.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9985,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9985
+  }
+ },
+ "audio:asv19\\LA_E_8422996.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_8228708.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9988,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9988
+  }
+ },
+ "audio:asv19\\LA_E_4491326.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_6469842.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3811699.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_5290713.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_4728212.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9984,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9984
+  }
+ },
+ "audio:asv19\\LA_E_8356060.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9967,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9967
+  }
+ },
+ "audio:asv19\\LA_E_1789336.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_7043918.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_5358645.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_8862303.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_5679901.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9989,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9989
+  }
+ },
+ "audio:asv19\\LA_E_9711562.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9812,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9812
+  }
+ },
+ "audio:asv19\\LA_E_1790321.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_2589560.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9976,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9976
+  }
+ },
+ "audio:asv19\\LA_E_9902916.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9991,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9991
+  }
+ },
+ "audio:asv19\\LA_E_8468369.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_3154690.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_5907680.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9992,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9992
+  }
+ },
+ "audio:asv19\\LA_E_3066139.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.999,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.999
+  }
+ },
+ "audio:asv19\\LA_E_3743987.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_3281176.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.1331,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "audio": 0.1331
+  }
+ },
+ "audio:asv19\\LA_E_3073484.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3670073.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9987,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9987
+  }
+ },
+ "audio:asv19\\LA_E_3419065.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9986,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9986
+  }
+ },
+ "audio:asv19\\LA_E_2351177.wav": {
+  "kind": "audio",
+  "label": 1,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.9983,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.9983
+  }
+ },
+ "audio:asv19\\LA_E_2368594.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_4570967.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0179,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0179
+  }
+ },
+ "audio:asv19\\LA_E_6641926.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0179,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0179
+  }
+ },
+ "audio:asv19\\LA_E_5040825.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0205,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0205
+  }
+ },
+ "audio:asv19\\LA_E_3293534.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.019,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.019
+  }
+ },
+ "audio:asv19\\LA_E_8626222.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0206,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0206
+  }
+ },
+ "audio:asv19\\LA_E_6826863.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_7131679.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.02,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.02
+  }
+ },
+ "audio:asv19\\LA_E_4210108.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0205,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0205
+  }
+ },
+ "audio:asv19\\LA_E_6067961.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0179,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0179
+  }
+ },
+ "audio:asv19\\LA_E_2044500.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0233,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0233
+  }
+ },
+ "audio:asv19\\LA_E_5490861.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_2541554.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.017,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.017
+  }
+ },
+ "audio:asv19\\LA_E_9967663.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0167,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0167
+  }
+ },
+ "audio:asv19\\LA_E_7720483.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0194,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0194
+  }
+ },
+ "audio:asv19\\LA_E_9419854.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.018,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.018
+  }
+ },
+ "audio:asv19\\LA_E_6634098.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0197,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0197
+  }
+ },
+ "audio:asv19\\LA_E_7969621.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0164,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0164
+  }
+ },
+ "audio:asv19\\LA_E_4494506.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0153,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0153
+  }
+ },
+ "audio:asv19\\LA_E_2777764.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:asv19\\LA_E_3070188.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0198,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0198
+  }
+ },
+ "audio:asv19\\LA_E_8189776.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0179,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0179
+  }
+ },
+ "audio:asv19\\LA_E_5591261.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0212,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0212
+  }
+ },
+ "audio:asv19\\LA_E_2089289.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_4022756.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0181,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0181
+  }
+ },
+ "audio:asv19\\LA_E_2667571.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0261,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0261
+  }
+ },
+ "audio:asv19\\LA_E_7302635.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0206,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0206
+  }
+ },
+ "audio:asv19\\LA_E_9309205.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:asv19\\LA_E_8293178.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0186,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0186
+  }
+ },
+ "audio:asv19\\LA_E_5853108.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0188,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0188
+  }
+ },
+ "audio:asv19\\LA_E_5694987.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0229,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0229
+  }
+ },
+ "audio:asv19\\LA_E_9775379.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0165,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0165
+  }
+ },
+ "audio:asv19\\LA_E_5258139.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0191,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0191
+  }
+ },
+ "audio:asv19\\LA_E_9897022.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0189,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0189
+  }
+ },
+ "audio:asv19\\LA_E_1819595.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:asv19\\LA_E_9893355.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "audio:asv19\\LA_E_7978316.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0195,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0195
+  }
+ },
+ "audio:asv19\\LA_E_1412604.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0168,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0168
+  }
+ },
+ "audio:asv19\\LA_E_8041591.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0199,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0199
+  }
+ },
+ "audio:asv19\\LA_E_9912461.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0166,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0166
+  }
+ },
+ "audio:asv19\\LA_E_9748113.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0163,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0163
+  }
+ },
+ "audio:asv19\\LA_E_1613408.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0203,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0203
+  }
+ },
+ "audio:asv19\\LA_E_9862588.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0197,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0197
+  }
+ },
+ "audio:asv19\\LA_E_8936464.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.019,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.019
+  }
+ },
+ "audio:asv19\\LA_E_9358075.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0164,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0164
+  }
+ },
+ "audio:asv19\\LA_E_8881352.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.02,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.02
+  }
+ },
+ "audio:asv19\\LA_E_1350377.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0209,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0209
+  }
+ },
+ "audio:asv19\\LA_E_9266414.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_9580856.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_5667435.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0167,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0167
+  }
+ },
+ "audio:asv19\\LA_E_3437910.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0162,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0162
+  }
+ },
+ "audio:asv19\\LA_E_7728665.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_6799052.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.017,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.017
+  }
+ },
+ "audio:asv19\\LA_E_9859405.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.017,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.017
+  }
+ },
+ "audio:asv19\\LA_E_4644881.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0197,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0197
+  }
+ },
+ "audio:asv19\\LA_E_2256037.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0238,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0238
+  }
+ },
+ "audio:asv19\\LA_E_8189792.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0171,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0171
+  }
+ },
+ "audio:asv19\\LA_E_6162524.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0174,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0174
+  }
+ },
+ "audio:asv19\\LA_E_6745492.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0194,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0194
+  }
+ },
+ "audio:asv19\\LA_E_1601873.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0204,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0204
+  }
+ },
+ "audio:asv19\\LA_E_5834361.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_6666104.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0192,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0192
+  }
+ },
+ "audio:asv19\\LA_E_8170881.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_6135912.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0192,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0192
+  }
+ },
+ "audio:asv19\\LA_E_6964855.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0182,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0182
+  }
+ },
+ "audio:asv19\\LA_E_8923985.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "audio:asv19\\LA_E_4446740.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0175,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0175
+  }
+ },
+ "audio:asv19\\LA_E_7956933.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0196,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0196
+  }
+ },
+ "audio:asv19\\LA_E_5172928.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0205,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0205
+  }
+ },
+ "audio:asv19\\LA_E_9195169.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.02,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.02
+  }
+ },
+ "audio:asv19\\LA_E_1045785.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:asv19\\LA_E_1753551.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.019,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.019
+  }
+ },
+ "audio:asv19\\LA_E_2486913.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.013,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.013
+  }
+ },
+ "audio:asv19\\LA_E_4581379.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0181,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0181
+  }
+ },
+ "audio:asv19\\LA_E_9846499.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0186,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0186
+  }
+ },
+ "audio:asv19\\LA_E_5272368.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0166,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0166
+  }
+ },
+ "audio:asv19\\LA_E_4704632.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0192,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0192
+  }
+ },
+ "audio:asv19\\LA_E_2968780.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0163,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0163
+  }
+ },
+ "audio:asv19\\LA_E_9337827.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0169,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0169
+  }
+ },
+ "audio:asv19\\LA_E_8622126.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0179,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0179
+  }
+ },
+ "audio:asv19\\LA_E_5773948.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0157,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0157
+  }
+ },
+ "audio:asv19\\LA_E_9994368.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.018,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.018
+  }
+ },
+ "audio:asv19\\LA_E_7769271.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0145,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0145
+  }
+ },
+ "audio:asv19\\LA_E_1178651.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0182,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0182
+  }
+ },
+ "audio:asv19\\LA_E_5422586.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0161,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0161
+  }
+ },
+ "audio:asv19\\LA_E_9013462.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0162,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0162
+  }
+ },
+ "audio:asv19\\LA_E_5780087.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:asv19\\LA_E_5882709.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0149,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0149
+  }
+ },
+ "audio:asv19\\LA_E_2321550.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0165,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0165
+  }
+ },
+ "audio:asv19\\LA_E_8432180.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.017,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.017
+  }
+ },
+ "audio:asv19\\LA_E_8204966.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_8316155.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_9440420.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0202,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0202
+  }
+ },
+ "audio:asv19\\LA_E_8672894.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0212,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0212
+  }
+ },
+ "audio:asv19\\LA_E_9506363.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "audio:asv19\\LA_E_1978797.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0171,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0171
+  }
+ },
+ "audio:asv19\\LA_E_1234718.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0185,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0185
+  }
+ },
+ "audio:asv19\\LA_E_2616113.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:asv19\\LA_E_2256889.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0187,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0187
+  }
+ },
+ "audio:asv19\\LA_E_3885033.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.018,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.018
+  }
+ },
+ "audio:asv19\\LA_E_2929931.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_8734813.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0191,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0191
+  }
+ },
+ "audio:asv19\\LA_E_1319523.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "audio:asv19\\LA_E_4484151.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0183,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0183
+  }
+ },
+ "audio:asv19\\LA_E_1873948.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0174,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0174
+  }
+ },
+ "audio:asv19\\LA_E_5600714.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0174,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0174
+  }
+ },
+ "audio:asv19\\LA_E_2431503.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.018,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.018
+  }
+ },
+ "audio:asv19\\LA_E_9050668.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0157,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0157
+  }
+ },
+ "audio:asv19\\LA_E_9410541.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0161,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0161
+  }
+ },
+ "audio:asv19\\LA_E_8911840.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0203,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0203
+  }
+ },
+ "audio:asv19\\LA_E_3925062.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0186,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0186
+  }
+ },
+ "audio:asv19\\LA_E_2562511.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0187,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0187
+  }
+ },
+ "audio:asv19\\LA_E_6255711.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0156,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0156
+  }
+ },
+ "audio:asv19\\LA_E_8350195.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.017,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.017
+  }
+ },
+ "audio:asv19\\LA_E_4169892.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0203,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0203
+  }
+ },
+ "audio:asv19\\LA_E_2075593.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0204,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0204
+  }
+ },
+ "audio:asv19\\LA_E_8863893.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0207,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0207
+  }
+ },
+ "audio:asv19\\LA_E_3783078.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0182,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0182
+  }
+ },
+ "audio:asv19\\LA_E_6767592.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0199,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0199
+  }
+ },
+ "audio:asv19\\LA_E_1876354.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0166,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0166
+  }
+ },
+ "audio:asv19\\LA_E_3166347.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0201,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0201
+  }
+ },
+ "audio:asv19\\LA_E_9378528.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_1697236.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0201,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0201
+  }
+ },
+ "audio:asv19\\LA_E_7999038.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0192,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0192
+  }
+ },
+ "audio:asv19\\LA_E_5989625.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_6314733.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0159,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0159
+  }
+ },
+ "audio:asv19\\LA_E_2687712.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0205,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0205
+  }
+ },
+ "audio:asv19\\LA_E_1582923.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0168,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0168
+  }
+ },
+ "audio:asv19\\LA_E_9917836.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.02,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.02
+  }
+ },
+ "audio:asv19\\LA_E_1772316.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:asv19\\LA_E_1894511.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_2810656.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0177,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0177
+  }
+ },
+ "audio:asv19\\LA_E_9047083.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.022,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.022
+  }
+ },
+ "audio:asv19\\LA_E_9259290.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.016,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.016
+  }
+ },
+ "audio:asv19\\LA_E_7610239.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0182,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0182
+  }
+ },
+ "audio:asv19\\LA_E_5650977.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0175,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0175
+  }
+ },
+ "audio:asv19\\LA_E_8334807.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0203,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0203
+  }
+ },
+ "audio:asv19\\LA_E_6236832.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.018,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.018
+  }
+ },
+ "audio:asv19\\LA_E_9892674.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0176,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0176
+  }
+ },
+ "audio:asv19\\LA_E_6007268.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0196,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0196
+  }
+ },
+ "audio:asv19\\LA_E_1538989.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0184,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0184
+  }
+ },
+ "audio:asv19\\LA_E_3338123.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0175,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0175
+  }
+ },
+ "audio:asv19\\LA_E_2038545.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0195,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0195
+  }
+ },
+ "audio:asv19\\LA_E_2499908.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0186,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0186
+  }
+ },
+ "audio:asv19\\LA_E_5921096.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0193,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0193
+  }
+ },
+ "audio:asv19\\LA_E_3871386.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0183,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0183
+  }
+ },
+ "audio:asv19\\LA_E_4870741.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0175,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0175
+  }
+ },
+ "audio:asv19\\LA_E_3902702.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0178,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0178
+  }
+ },
+ "audio:asv19\\LA_E_6764440.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "audio:asv19\\LA_E_5321810.wav": {
+  "kind": "audio",
+  "label": 0,
+  "source": "asv19",
+  "sets": [
+   "asv19"
+  ],
+  "score": 0.0173,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "audio": 0.0173
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\625.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1268,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.0911,
+   "frame": 0.1497,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\380.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2096,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.0692,
+   "frame": 0.2994,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\319.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1814,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.0551,
+   "frame": 0.2621,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\945.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.387,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1873,
+   "frame": 0.5147,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\821.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.305,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.292,
+   "frame": 0.3133,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\855.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1637,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.0337,
+   "frame": 0.2468,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\035.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3414,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1597,
+   "frame": 0.4576,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\847.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3787,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.0364,
+   "frame": 0.5976,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\176.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2464,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.0349,
+   "frame": 0.3817,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\029.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2895,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.2688,
+   "frame": 0.3028,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\660.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2978,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1066,
+   "frame": 0.42,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\953.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1425,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.0372,
+   "frame": 0.2098,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\128.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2646,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1964,
+   "frame": 0.3082,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\955.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2885,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1314,
+   "frame": 0.3889,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\135.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.4119,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.3638,
+   "frame": 0.4426,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\755.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.152,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.1044,
+   "frame": 0.1824,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\801.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2799,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.3288,
+   "frame": 0.1406,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\759.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.4266,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.5411,
+   "frame": 0.1008,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\488.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3571,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1339,
+   "frame": 0.4998,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\314.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3381,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.2608,
+   "frame": 0.3875,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\321.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3514,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.089,
+   "frame": 0.5192,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\670.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2157,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.035,
+   "frame": 0.3313,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\842.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1365,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.1032,
+   "frame": 0.1578,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\278.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.5667,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.1969,
+   "frame": 0.8032,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\280.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.2437,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.2363,
+   "frame": 0.2485,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\623.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.581,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.0915,
+   "frame": 0.894,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\862.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.6493,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.1424,
+   "frame": 0.9734,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\485.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.3073,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.0832,
+   "frame": 0.4506,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\851.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.6965,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.7416,
+   "frame": 0.5682,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\479.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp",
+   "aigen"
+  ],
+  "score": 0.1675,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1675,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\812.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.2021,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.1348,
+   "frame": 0.2452,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\732.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.4239,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.4782,
+   "frame": 0.2695,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\169.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.2998,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.3471,
+   "frame": 0.1651,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\425.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.2538,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.1521,
+   "frame": 0.3188,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\706.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.1863,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1863,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\669.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.4389,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.546,
+   "frame": 0.1342,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\255.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.3888,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.1569,
+   "frame": 0.537,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\044.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.364,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.375,
+   "frame": 0.3326,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\452.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.4351,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.5494,
+   "frame": 0.1097,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\original\\995.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "original",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.1738,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.145,
+   "frame": 0.1922,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\314_347.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.816,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9629,
+   "frame": 0.398,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\114_102.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7448,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.9624,
+   "frame": 0.1254,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\801_855.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7264,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.9267,
+   "frame": 0.1564,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\924_917.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8917,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9607,
+   "frame": 0.6955,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\257_420.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.5432,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.5432,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\376_381.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7393,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9064,
+   "frame": 0.2636,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\380_358.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.6056,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.71,
+   "frame": 0.3084,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Deepfakes\\367_371.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Deepfakes",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8781,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9423,
+   "frame": 0.6955,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\949_868.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8672,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9554,
+   "frame": 0.616,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\352_319.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.6915,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.8254,
+   "frame": 0.3105,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\706_479.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7476,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9273,
+   "frame": 0.2362,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\186_170.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.531,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.6567,
+   "frame": 0.1731,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\842_714.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7302,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9099,
+   "frame": 0.2189,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\488_399.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8686,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9664,
+   "frame": 0.5903,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\623_630.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8079,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.6455,
+   "frame": 0.9118,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\Face2Face\\467_462.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "Face2Face",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8386,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9389,
+   "frame": 0.5531,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\919_015.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7282,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.9235,
+   "frame": 0.1722,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\367_371.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8611,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9265,
+   "frame": 0.6751,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\314_347.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8289,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9786,
+   "frame": 0.4028,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\288_321.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7573,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9394,
+   "frame": 0.2392,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\035_036.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8064,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9276,
+   "frame": 0.4613,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\550_452.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.2494,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2494,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\682_669.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7468,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.95,
+   "frame": 0.1683,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceSwap\\376_381.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceSwap",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7795,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.9546,
+   "frame": 0.2812,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\801_855.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7533,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.9629,
+   "frame": 0.1566,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\418_507.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.4433,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.4433,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\384_932.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8717,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.8238,
+   "frame": 0.9023,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\176_190.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.4551,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.4551,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\608_675.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.745,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.8336,
+   "frame": 0.4928,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\970_973.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.9769,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.9536,
+   "frame": 0.9918,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\732_691.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7852,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.959,
+   "frame": 0.2905,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\NeuralTextures\\186_170.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "NeuralTextures",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7171,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.9042,
+   "frame": 0.1845,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\389_480.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.1882,
+  "verdict": "likely_real",
+  "confidence": "high",
+  "signals": {
+   "face": 0.1622,
+   "frame": 0.2049,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\078_955.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.7247,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.8466,
+   "frame": 0.3777,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\924_917.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.6244,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.2474,
+   "frame": 0.8655,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\634_660.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8545,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.923,
+   "frame": 0.6597,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\705_707.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.8983,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.942,
+   "frame": 0.7738,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\724_725.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.3649,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3649,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\386_154.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.6766,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.6672,
+   "frame": 0.6826,
+   "audio": null
+  }
+ },
+ "video:ffpp\\faceforensics_c23\\FaceForensics++_C23\\FaceShifter\\114_102.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "FaceShifter",
+  "sets": [
+   "ffpp"
+  ],
+  "score": 0.6772,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": 0.874,
+   "frame": 0.117,
+   "audio": null
+  }
+ },
+ "video:aigen\\veo3_802b9762e66efd255afd20840b4bf4f626acef5c.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.667,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4519,
+   "audio": 0.7852
+  }
+ },
+ "video:aigen\\veo3_5f0fe1e7067109cb212b6d14a009456ee5da0454.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5933,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.6749,
+   "frame": 0.2574,
+   "audio": 0.6735
+  }
+ },
+ "video:aigen\\veo3_cd106dc0801d6f2fdb4340dc329fd4da297d9803.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7635,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": 0.6789,
+   "frame": 0.7784,
+   "audio": 0.8061
+  }
+ },
+ "video:aigen\\veo3_417bc53fda5dc39f3c1a23e7c1b97b4dc22f5383.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6952,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4302,
+   "audio": 0.8408
+  }
+ },
+ "video:aigen\\veo3_709827b270c049c4838de2fd1205af4bf9f59445.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9639,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9003,
+   "audio": 0.9988
+  }
+ },
+ "video:aigen\\veo3_535d9102895e2729995d0168d47125fd80b118ddb.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5226,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.5278,
+   "audio": 0.5101
+  }
+ },
+ "video:aigen\\veo3_1ec1b327076725e662aeddca355799537b449e91.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7075,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.6348,
+   "audio": 0.7475
+  }
+ },
+ "video:aigen\\veo3_733d0061a45c022ad410ff6af7356d443484331e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9811,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9515,
+   "audio": 0.9973
+  }
+ },
+ "video:aigen\\veo3_709827b270c049c4838de2fd1205af4bf9f59426.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6154,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.239,
+   "frame": 0.7452,
+   "audio": 0.7809
+  }
+ },
+ "video:aigen\\veo3_d763fc5c177fee052116801c2bf28c84415ca8a7.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5497,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4689,
+   "audio": 0.5941
+  }
+ },
+ "video:aigen\\veo3_638a03a4b2a406ed09f7ea188792fb37a5ae9574.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8604,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.8854,
+   "audio": 0.8009
+  }
+ },
+ "video:aigen\\veo3_709827b270c049c4838de2fd1205af4bf9f59470.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6941,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.7641,
+   "audio": 0.5272
+  }
+ },
+ "video:aigen\\veo3_61e18b4103ce3119add20f5af338f0bce277a858.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8907,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9585,
+   "audio": 0.7289
+  }
+ },
+ "video:aigen\\veo3_2fbb282e2e826cc1b3b6ec79f7ae0637aa1383e6.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5692,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4959,
+   "audio": 0.6094
+  }
+ },
+ "video:aigen\\veo3_25400be0d7ba9f2084cb7453dbbb1d2cae3bb20ac.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "veo3",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7309,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4459,
+   "audio": 0.8875
+  }
+ },
+ "video:aigen\\sora2_8fcf3b5a12e6b5a98f91264ddd30162197e1e7ce.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8838,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.6743,
+   "audio": 0.9989
+  }
+ },
+ "video:aigen\\sora2_6aa6b912bab2d6fa26348b8137d272104dd27532.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8343,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.535,
+   "audio": 0.9987
+  }
+ },
+ "video:aigen\\sora2_58e7ae166afa2f10a40af454cea4caf4b03632e236.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.981,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9483,
+   "audio": 0.999
+  }
+ },
+ "video:aigen\\sora2_709827b270c049c4838de2fd1205af4bf9f59445.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8818,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.6688,
+   "audio": 0.9988
+  }
+ },
+ "video:aigen\\sora2_eca96aec8ef6892c34f75fd0d615d0e0d761e162.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7454,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2845,
+   "audio": 0.9985
+  }
+ },
+ "video:aigen\\sora2_73595362a008eca4be9ace5686b0e6983e15edf5.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5699,
+  "verdict": "inconclusive",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4768,
+   "audio": 0.621
+  }
+ },
+ "video:aigen\\sora2_709827b270c049c4838de2fd1205af4bf9f59345.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9135,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.7582,
+   "audio": 0.9988
+  }
+ },
+ "video:aigen\\sora2_a5d07266a8416ffa9e4fcacf5b8ae05090d5d047.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5757,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3061,
+   "audio": 0.7238
+  }
+ },
+ "video:aigen\\sora2_b532ca231393f7038c5db9586ba2d7358daa8c7d.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7833,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.5396,
+   "audio": 0.9171
+  }
+ },
+ "video:aigen\\sora2_c42e7145ffc814029700f7a03aedaffa9add6bc14.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.859,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.6043,
+   "audio": 0.9989
+  }
+ },
+ "video:aigen\\sora2_bb55a7b75c34749ecc3c41ec6092730ea4ab1d0f.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7954,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.4247,
+   "audio": 0.999
+  }
+ },
+ "video:aigen\\sora2_709827b270c049c4838de2fd1205af4bf9f59470.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9095,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.7468,
+   "audio": 0.9988
+  }
+ },
+ "video:aigen\\sora2_c42e7145ffc814029700f7a03aedaffa9add6bc72.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7742,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.3741,
+   "audio": 0.9939
+  }
+ },
+ "video:aigen\\sora2_4185f481f3f416ba332794eaabb62c4904e37d35.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6065,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.285,
+   "frame": 0.6929,
+   "audio": 0.7571
+  }
+ },
+ "video:aigen\\sora2_bedc652b88dabc70e1996d8bba62942a8e9e7ad0.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "sora2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8747,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.6486,
+   "audio": 0.9989
+  }
+ },
+ "video:aigen\\kling_5a8a0eba5bec5fc610cf1ef79ddcb3ac1509ec59.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6561,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.6561,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484342e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2834,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2834,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484410e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3631,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3631,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_c42e7145ffc814029700f7a03aedaffa9add6bc80.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7514,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.7514,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484409e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.5696,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.5696,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484412e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6274,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.6274,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_10df7b887522411ec5bab8d1bbeab5da9802bc22.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3947,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3947,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_e14aa9869c271213378ff988651dcd95c00f7b2e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3886,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3886,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484343e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2376,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2376,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_58e7ae166afa2f10a40af454cea4caf4b03632e225.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2712,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2712,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_733d0061a45c022ad410ff6af7356d443484337e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2027,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2027,
+   "audio": null
+  }
+ },
+ "video:aigen\\kling_8faac1c467e4e18b4f5a381a2d107c8713daa4f7.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "kling",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.147,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.147,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_ad9eea6d91a05b23e7ca73001fc33d627897f166.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7896,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.7896,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_39691e15c62cb0b9ba072532e82eb91ca1f20d46f.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8885,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.8885,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_c3d4d4b00e1023c2721c07fe2c918cdf76abcccf.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2872,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2872,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_12a4ba4bbd8d370fdf2e8dd9322f6f0280bd284b.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.887,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.887,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_709827b270c049c4838de2fd1205af4bf9f59470.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8652,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.8652,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_f1403590da61406d9173d02a38755b41c7a12d5b.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9449,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.8467,
+   "audio": 0.9988
+  }
+ },
+ "video:aigen\\wan2_5eb99cdd7d5f65f9371ee0a9463e422d7107b68e.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.961,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.961,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_58e7ae166afa2f10a40af454cea4caf4b03632e194.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7254,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.8271,
+   "audio": 0.483
+  }
+ },
+ "video:aigen\\wan2_d9a99d52c0c50bcfd525f41cc2ef95a7ca1b5c6b.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9267,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.7951,
+   "audio": 0.999
+  }
+ },
+ "video:aigen\\wan2_709827b270c049c4838de2fd1205af4bf9f59427.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9389,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9389,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_5a8a0eba5bec5fc610cf1ef79ddcb3ac1509ec59.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9867,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9867,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_99055d3b4e7fa8737cdfb13d5810b49a9666482b.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8371,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.9083,
+   "audio": 0.6672
+  }
+ },
+ "video:aigen\\wan2_6a2ceda7ab98b3dee90d330616161ce582760d74.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.8714,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.8714,
+   "audio": null
+  }
+ },
+ "video:aigen\\wan2_535d9102895e2729995d0168d47125fd80b78ddb.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.9572,
+  "verdict": "likely_fake",
+  "confidence": "high",
+  "signals": {
+   "face": null,
+   "frame": 0.881,
+   "audio": 0.999
+  }
+ },
+ "video:aigen\\wan2_88023100c3f2c90763f2ef67d90828588a34604c.mp4": {
+  "kind": "video",
+  "label": 1,
+  "source": "wan2",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2937,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2937,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_5909007.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6575,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.6575,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8788921.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.4925,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.5574,
+   "frame": 0.3076,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_19865000.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.387,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.387,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_15150943.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6359,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": 0.794,
+   "frame": 0.1858,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9490331.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7808,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.7808,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9019588.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.6731,
+  "verdict": "likely_fake",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.6731,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_11931976.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1963,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1963,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9025795.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.7287,
+  "verdict": "likely_fake",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.8037,
+   "frame": 0.5152,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8998890.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3005,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.2379,
+   "frame": 0.3405,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9033987.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3629,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3629,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9034016.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.293,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.293,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8788932.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3373,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.4235,
+   "frame": 0.0919,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8999288.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3268,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.203,
+   "frame": 0.406,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8319301.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1742,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1742,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_20532931.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1156,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1156,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_13987535.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3398,
+  "verdict": "likely_real",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3398,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_19201953.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.256,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.256,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9032416.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3389,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.3195,
+   "frame": 0.3513,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8319007.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2686,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2686,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_6107293.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1344,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1344,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_5904786.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3297,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": 0.3228,
+   "frame": 0.3341,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_6485651.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2397,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2397,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_8319080.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3859,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3859,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_19448052.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.4025,
+  "verdict": "inconclusive",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.4025,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_20386652.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.3106,
+  "verdict": "likely_real",
+  "confidence": "low",
+  "signals": {
+   "face": null,
+   "frame": 0.3106,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_15060268.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1668,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1668,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_6398844.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.1744,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.1744,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_6781046.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2295,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2295,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_10034690.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.23,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.23,
+   "audio": null
+  }
+ },
+ "video:aigen\\pexels_5000_0_9489685.mp4": {
+  "kind": "video",
+  "label": 0,
+  "source": "pexels",
+  "sets": [
+   "aigen"
+  ],
+  "score": 0.2086,
+  "verdict": "likely_real",
+  "confidence": "medium",
+  "signals": {
+   "face": null,
+   "frame": 0.2086,
+   "audio": null
+  }
+ }
+}

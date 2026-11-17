@@ -1,0 +1,129 @@
+{
+ "video": [
+  {
+   "rule": "v1 hand-set blend",
+   "n": 167,
+   "auc": 0.8987,
+   "acc@0.5": 0.8563,
+   "fakes_flagged": 0.701,
+   "fakes_missed": 0.0928,
+   "real_false_alarm": 0.0714,
+   "real_cleared": 0.6429,
+   "inconclusive": 0.2395
+  },
+  {
+   "rule": "calibrated fusion (out-of-fold)",
+   "n": 167,
+   "auc": 0.924,
+   "acc@0.5": 0.8503,
+   "fakes_flagged": 0.732,
+   "fakes_missed": 0.0309,
+   "real_false_alarm": 0.1,
+   "real_cleared": 0.6714,
+   "inconclusive": 0.2335
+  },
+  {
+   "rule": "  - v1, ffpp",
+   "n": 80,
+   "auc": 0.9425,
+   "acc@0.5": 0.8875,
+   "fakes_flagged": 0.775,
+   "fakes_missed": 0.05,
+   "real_false_alarm": 0.025,
+   "real_cleared": 0.625,
+   "inconclusive": 0.2625
+  },
+  {
+   "rule": "  - calibrated, ffpp (out-of-fold)",
+   "n": 80,
+   "auc": 0.9669,
+   "acc@0.5": 0.9375,
+   "fakes_flagged": 0.825,
+   "fakes_missed": 0.025,
+   "real_false_alarm": 0.05,
+   "real_cleared": 0.875,
+   "inconclusive": 0.1125
+  },
+  {
+   "rule": "  - v1, aigen",
+   "n": 117,
+   "auc": 0.8751,
+   "acc@0.5": 0.8376,
+   "fakes_flagged": 0.6491,
+   "fakes_missed": 0.1228,
+   "real_false_alarm": 0.0833,
+   "real_cleared": 0.6667,
+   "inconclusive": 0.2393
+  },
+  {
+   "rule": "  - calibrated, aigen (out-of-fold)",
+   "n": 117,
+   "auc": 0.8971,
+   "acc@0.5": 0.812,
+   "fakes_flagged": 0.6667,
+   "fakes_missed": 0.0351,
+   "real_false_alarm": 0.1167,
+   "real_cleared": 0.6333,
+   "inconclusive": 0.2735
+  }
+ ],
+ "audio": [
+  {
+   "rule": "raw voice score: DF-Eval-2024",
+   "n": 250,
+   "auc": 0.9206,
+   "acc@0.5": 0.82,
+   "fakes_flagged": 0.816,
+   "fakes_missed": 0.112,
+   "real_false_alarm": 0.152,
+   "real_cleared": 0.768,
+   "inconclusive": 0.076
+  },
+  {
+   "rule": "Platt-recalibrated: DF-Eval-2024 (out-of-fold)",
+   "n": 250,
+   "auc": 0.9141,
+   "acc@0.5": 0.848,
+   "fakes_flagged": 0.8,
+   "fakes_missed": 0.152,
+   "real_false_alarm": 0.064,
+   "real_cleared": 0.792,
+   "inconclusive": 0.096
+  },
+  {
+   "rule": "raw voice score: ASVspoof2019",
+   "n": 299,
+   "auc": 1.0,
+   "acc@0.5": 0.9732,
+   "fakes_flagged": 0.9463,
+   "fakes_missed": 0.0403,
+   "real_false_alarm": 0.0,
+   "real_cleared": 1.0,
+   "inconclusive": 0.0067
+  },
+  {
+   "rule": "Platt-recalibrated: ASVspoof2019 (never used for fitting)",
+   "n": 299,
+   "auc": 1.0,
+   "acc@0.5": 0.9699,
+   "fakes_flagged": 0.9329,
+   "fakes_missed": 0.047,
+   "real_false_alarm": 0.0,
+   "real_cleared": 1.0,
+   "inconclusive": 0.01
+  }
+ ],
+ "params": {
+  "video": {
+   "intercept": 0.2057,
+   "face": 1.5974,
+   "frame": 0.9349,
+   "fitted_intercept": 0.5319,
+   "benchmark_prior_logodds": 0.3262
+  },
+  "audio": {
+   "a": 0.5488,
+   "b": -0.5689
+  }
+ }
+}

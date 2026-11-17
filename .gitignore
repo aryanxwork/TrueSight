@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-gpu/
+backend/models/
+backend/.tmp/
+# Node
+node_modules/
+frontend/dist/
+# Secrets
+.env
+*.env
+!.env.example
+# Benchmark data (large, licensed separately) — results are committed
+benchmarks/data/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Demo clips (from research datasets - local demo only, do not redistribute)
+demo_samples/

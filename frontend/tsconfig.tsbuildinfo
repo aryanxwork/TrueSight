@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/history.tsx","./src/components/icons.tsx","./src/components/resultview.tsx","./src/components/sections.tsx","./src/components/timelinechart.tsx","./src/components/uploadpanel.tsx","./src/components/waveform.tsx","./src/lib/api.ts","./src/lib/format.ts","./src/lib/models.ts","./src/lib/types.ts"],"version":"5.8.3"}
